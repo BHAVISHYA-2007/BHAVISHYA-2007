@@ -1,13 +1,10 @@
 #  NAMASTE🙏, I'm Bhavishya Bhati
-**A passionate B.Tech CSE(IOT) | Generative AI | LLMs Integration | DSA | Industry 4.0 & Tech Enthusiast [IIOT] | (USAR’29) Student**
 
-Email Me 👉 ✉️ **bhavishyabhati2007@gmail.com** For Collaboration/Project or Anything Else. 😊
+**A passionate B.Tech CSE(IOT) Sophomore | Generative AI | LLMs Integration | DSA | Industry 4.0 & Tech Enthusiast [IIOT] | (USAR’29) **
 
-- 🔭 **I’m currently working on:** ORBIT-Ai
-- 🌱 **I’m currently learning:** Generative AI
-- 🤔 **I’m looking for help with:** ORBIT-Ai
-- 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** bhavishyabhati2007@gmail.com
+🔭 I’m currently working on: ORBIT-Ai
+🌱 I’m currently learning: Generative AI
+📫 Contact me: bhavishyabhati2007@gmail.com
 
 ## 🔗 I am a passionate B.Tech Student @ USAR GGSIPU EDC. 
 
@@ -79,6 +76,30 @@ Email Me 👉 ✉️ **bhavishyabhati2007@gmail.com** For Collaboration/Project 
 
 <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
   <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn" width="80" height="80"/>
+</a>
+
+<a href="https://www.arduino.cc/" target="_blank" rel="noreferrer">
+  <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" width="80" height="80" style="margin:12px;" />
+</a>
+
+<a href="https://www.docker.com/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="80" height="80" style="margin:12px;" />
+</a>
+
+<a href="https://git-scm.com/" target="_blank" rel="noreferrer">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="80" height="80" style="margin:12px;" />
+</a>
+
+<a href="https://kubernetes.io" target="_blank" rel="noreferrer">
+  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="80" height="80" style="margin:12px;" />
+</a>
+
+<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="80" height="80" style="margin:12px;" />
+</a>
+
+<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="80" height="80" style="margin:12px;" />
 </a>
 
 </p>
