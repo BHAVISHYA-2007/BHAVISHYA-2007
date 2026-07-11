@@ -107,15 +107,15 @@
 <a href="https://www.instagram.com/bhavishyabhati07/" target="_blank">
   <img src="https://img.magnific.com/premium-psd/instagram-logo-social-media-icon_705838-13489.jpg?semt=ais_hybrid&w=740&q=80"
        alt="Instagram"
-       width="30"
-       height="30"
-       style="border-radius:10px;">&nbsp;&nbsp;&nbsp;
+       width="60"
+       height="60"
+       style="border-radius:10px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   
 <a href="https://www.linkedin.com/in/bhavishyabhati07/" target="_blank">
   <img src="https://img.magnific.com/premium-vector/round-linkedin-logo-isolated-white-background_469489-985.jpg?w=360"
        alt="LinkedIn"
-       width="50"
-       height="50"
+       width="60"
+       height="60"
        style="border-radius:10px;">
 </a>
 
