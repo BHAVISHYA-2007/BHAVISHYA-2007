@@ -11,7 +11,7 @@ Email Me 👉 ✉️ **bhavishyabhati2007@gmail.com** For Collaboration/Project 
 
 ## 🔗 I am a passionate B.Tech Student @ USAR GGSIPU EDC. 
 
-[![Instagram](https://img.shields.io/badge/Instagram-Techno%20Snag-pink?logo=instagram&logoColor=white)](https://www.instagram.com/bhavishyabhati07/) 
+[![Instagram](https://img.shields.io/badge/Instagram-Bhavishya%20Bhati-pink?logo=instagram&logoColor=white)](https://www.instagram.com/bhavishyabhati07/) 
 
 [![](https://visitcount.itsvg.in/api?id=alamimran613&icon=1&color=4)](https://visitcount.itsvg.in)
 
