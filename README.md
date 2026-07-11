@@ -1,10 +1,10 @@
 #  NAMASTE🙏, I'm Bhavishya Bhati
 
-**A passionate B.Tech CSE(IOT) Sophomore | Generative AI | LLMs Integration | DSA | Industry 4.0 & Tech Enthusiast [IIOT] | (USAR’29) **
+**A passionate B.Tech CSE(IOT) Sophomore | Generative AI | LLMs Integration | DSA | Industry 4.0 & Tech Enthusiast [IIOT] | (USAR’29)**
 
--🔭 I’m currently working on: ORBIT-Ai
--🌱 I’m currently learning: Generative AI
--📫 Contact me: bhavishyabhati2007@gmail.com
+- 🔭 **I’m currently working on:** ORBIT-Ai
+- 🌱 **I’m currently learning:** Generative AI
+- 📫 **Contact me:** bhavishyabhati2007@gmail.com
 
 ## 🔗 I am a passionate B.Tech Student @ USAR GGSIPU EDC. 
 
