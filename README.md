@@ -8,7 +8,7 @@
 
 ## 🔗 I am a passionate B.Tech Student @ USAR GGSIPU EDC. 
 
-[![Instagram](https://img.shields.io/badge/Instagram-Bhavishya%20Bhati-pink?logo=instagram&logoColor=white)](https://www.instagram.com/bhavishyabhati07/) [![Linkedin](https://img.shields.io/badge/LinkedIn-Bhavishya%20Bhati-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavishyabhati07/)
+[![Instagram](https://img.shields.io/badge/Instagram-Bhavishya%20Bhati-pink?logo=instagram&logoColor=white)](https://www.instagram.com/bhavishya__bhati/) [![Linkedin](https://img.shields.io/badge/LinkedIn-Bhavishya%20Bhati-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavishyabhati07/)
 <h3 align="center">
   Google Student Ambassador
   <br>
@@ -104,7 +104,7 @@
 </p>
 
 ## 🌐 Socials:
-<a href="https://www.instagram.com/bhavishyabhati07/" target="_blank">
+<a href="https://www.instagram.com/bhavishya__bhati/" target="_blank">
   <img src="https://img.magnific.com/premium-psd/instagram-logo-social-media-icon_705838-13489.jpg?semt=ais_hybrid&w=740&q=80"
        alt="Instagram"
        width="60"
