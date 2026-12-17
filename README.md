@@ -31,7 +31,7 @@
 <p align="left" style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center;">
 
 <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="80" height="80"/>
+  <img src="https://skillicons.dev/icons?i=aws" alt="AWS" width="80" height="80"/>
 </a>&nbsp;&nbsp;&nbsp;
 
 <a href="https://www.chartjs.org" target="_blank" rel="noreferrer">
